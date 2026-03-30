@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="cs" data-lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisens — Webové stránky, které prodávají</title>
+  <meta name="description" content="Tvoříme moderní weby, e-shopy a digitální řešení na míru. Od návrhu po nasazení.">
+  <meta name="keywords" content="tvorba webu, webové stránky, e-shop, CMS, web design, webový vývoj, Artisens">
+  <meta name="author" content="Artisens">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Artisens — Webové stránky, které prodávají">
+  <meta property="og:description" content="Tvoříme moderní weby, e-shopy a digitální řešení na míru. Od návrhu po nasazení.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://artisens.eu/">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:image" content="https://artisens.eu/Artisens_Logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://artisens.eu/">
+  <link rel="icon" href="Artisens_Logo.png" type="image/png">
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Artisens",
+    "description": "Tvoříme moderní weby, e-shopy a digitální řešení na míru.",
+    "url": "https://artisens.eu",
+    "logo": "https://artisens.eu/Artisens_Logo.png",
+    "serviceType": ["Web Development", "E-commerce", "Web Design", "CMS Development"],
+    "areaServed": {"@type": "Country", "name": "CZ"},
+    "priceRange": "$$"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__logo">
+        <img src="Artisens_Logo.png" alt="Artisens" width="140" height="40">
+      </a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="#about" data-cs="O nás" data-en="About Us">O nás</a></li>
+        <li><a href="#services" data-cs="Služby" data-en="Services">Služby</a></li>
+        <li><a href="#packages" data-cs="Balíčky" data-en="Packages">Balíčky</a></li>
+        <li><a href="#configurator" data-cs="Konfigurátor" data-en="Configurator">Konfigurátor</a></li>
+        <li><a href="#process" data-cs="Jak pracujeme" data-en="Our Process">Jak pracujeme</a></li>
+        <li><a href="#contact" data-cs="Kontakt" data-en="Contact">Kontakt</a></li>
+        <li>
+          <button class="lang-switch" id="langSwitch" aria-label="Switch language">EN</button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__orb hero__orb--3"></div>
+    </div>
+    <div class="container hero__content">
+      <h1 class="hero__title">
+        <span data-cs="Tvoříme weby," data-en="We build websites">Tvoříme weby,</span><br>
+        <span class="gradient-text" data-cs="které prodávají." data-en="that sell.">které prodávají.</span>
+      </h1>
+      <p class="hero__subtitle" data-cs="Od prvního návrhu po úspěšné nasazení. Moderní design, rychlost a řešení na míru pro váš byznys." data-en="From first draft to successful deployment. Modern design, speed and custom solutions for your business.">Od prvního návrhu po úspěšné nasazení. Moderní design, rychlost a řešení na míru pro váš byznys.</p>
+      <div class="hero__actions">
+        <a href="#packages" class="btn btn--primary" data-cs="Prohlédnout balíčky" data-en="View Packages">Prohlédnout balíčky</a>
+        <a href="#contact" class="btn btn--outline" data-cs="Nezávazná konzultace" data-en="Free Consultation">Nezávazná konzultace</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag" data-cs="Kdo jsme" data-en="Who We Are">Kdo jsme</span>
+        <h2 class="section__title" data-cs="Digitální řemeslníci s vášní pro detail" data-en="Digital craftsmen with a passion for detail">Digitální řemeslníci s&nbsp;vášní pro detail</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__card">
+          <div class="about__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 data-cs="Komplexní přístup" data-en="Comprehensive Approach">Komplexní přístup</h3>
+          <p data-cs="Neděláme jen hezké stránky. Stavíme digitální nástroje, které přinášejí výsledky — od strategie přes design po vývoj a nasazení." data-en="We don't just make pretty pages. We build digital tools that deliver results — from strategy through design to development and deployment.">Neděláme jen hezké stránky. Stavíme digitální nástroje, které přinášejí výsledky — od strategie přes design po vývoj a nasazení.</p>
+        </div>
+        <div class="about__card">
+          <div class="about__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3 data-cs="Moderní technologie" data-en="Modern Technologies">Moderní technologie</h3>
+          <p data-cs="Pracujeme s nejnovějšími frameworky a nástroji. Vaše stránky budou rychlé, bezpečné a připravené na budoucnost." data-en="We work with the latest frameworks and tools. Your site will be fast, secure and future-proof.">Pracujeme s nejnovějšími frameworky a nástroji. Vaše stránky budou rychlé, bezpečné a připravené na budoucnost.</p>
+        </div>
+        <div class="about__card">
+          <div class="about__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3 data-cs="Osobní přístup" data-en="Personal Touch">Osobní přístup</h3>
+          <p data-cs="Každý projekt je unikátní. Nasloucháme vašim potřebám a tvoříme řešení přesně pro vás — bez šablon, bez kompromisů." data-en="Every project is unique. We listen to your needs and create solutions tailored to you — no templates, no compromises.">Každý projekt je unikátní. Nasloucháme vašim potřebám a tvoříme řešení přesně pro vás — bez šablon, bez kompromisů.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section--dark" id="services">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag" data-cs="Co nabízíme" data-en="What We Offer">Co nabízíme</span>
+        <h2 class="section__title" data-cs="Vše, co váš web potřebuje" data-en="Everything your website needs">Vše, co váš web potřebuje</h2>
+      </div>
+      <div class="services__grid">
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3 data-cs="Webové stránky na míru" data-en="Custom Websites">Webové stránky na míru</h3>
+          <p data-cs="Responzivní, rychlé a optimalizované pro vyhledávače. Od jednoduchých prezentací po komplexní portály." data-en="Responsive, fast and SEO-optimized. From simple presentations to complex portals.">Responzivní, rychlé a optimalizované pro vyhledávače. Od jednoduchých prezentací po komplexní portály.</p>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+          </div>
+          <h3 data-cs="E-shopy" data-en="E-commerce">E-shopy</h3>
+          <p data-cs="Kompletní e-shopová řešení s platební bránou GoPay, napojením na Zásilkovnu a správou objednávek." data-en="Complete e-commerce solutions with GoPay payments, Zásilkovna shipping and order management.">Kompletní e-shopová řešení s platební bránou GoPay, napojením na Zásilkovnu a správou objednávek.</p>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <h3 data-cs="Vlastní CMS" data-en="Custom CMS">Vlastní CMS</h3>
+          <p data-cs="Intuitivní redakční systém na míru. Spravujte texty, obrázky, blog i galerie bez znalosti kódu." data-en="Intuitive custom content management. Manage texts, images, blog and galleries without coding.">Intuitivní redakční systém na míru. Spravujte texty, obrázky, blog i galerie bez znalosti kódu.</p>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+          </div>
+          <h3 data-cs="Mailing & Newsletter" data-en="Mailing & Newsletter">Mailing & Newsletter</h3>
+          <p data-cs="Automatizované e-maily, newslettery a notifikace. Zůstaňte v kontaktu se svými zákazníky." data-en="Automated emails, newsletters and notifications. Stay in touch with your customers.">Automatizované e-maily, newslettery a notifikace. Zůstaňte v kontaktu se svými zákazníky.</p>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <h3 data-cs="Vícejazyčnost" data-en="Multilingual">Vícejazyčnost</h3>
+          <p data-cs="CZ/EN i další jazykové mutace. Oslovte zákazníky po celém světě ve jejich jazyce." data-en="CZ/EN and other language versions. Reach customers worldwide in their language.">CZ/EN i další jazykové mutace. Oslovte zákazníky po celém světě ve jejich jazyce.</p>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/></svg>
+          </div>
+          <h3 data-cs="Blog & Magazín" data-en="Blog & Magazine">Blog & Magazín</h3>
+          <p data-cs="Publikujte články s WYSIWYG editorem, kategoriemi a galerií. Budujte autoritu ve svém oboru." data-en="Publish articles with WYSIWYG editor, categories and gallery. Build authority in your field.">Publikujte články s WYSIWYG editorem, kategoriemi a galerií. Budujte autoritu ve svém oboru.</p>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+          </div>
+          <h3 data-cs="Tvorba loga & textů" data-en="Logo & Copywriting">Tvorba loga & textů</h3>
+          <p data-cs="Kompletní vizuální identita — logo, firemní barvy a texty, které mluví jazykem vašich zákazníků." data-en="Complete visual identity — logo, brand colors and copy that speaks your customers' language.">Kompletní vizuální identita — logo, firemní barvy a texty, které mluví jazykem vašich zákazníků.</p>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3 data-cs="Doména & Hosting" data-en="Domain & Hosting">Doména & Hosting</h3>
+          <p data-cs="Zajistíme registraci domény, nasazení na server a kompletní technický servis. Vy se staráte o byznys." data-en="We handle domain registration, server deployment and full technical service. You focus on business.">Zajistíme registraci domény, nasazení na server a kompletní technický servis. Vy se staráte o byznys.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="section" id="packages">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag" data-cs="Ceník" data-en="Pricing">Ceník</span>
+        <h2 class="section__title" data-cs="Vyberte si balíček, který sedí" data-en="Choose the package that fits">Vyberte si balíček, který sedí</h2>
+        <p class="section__desc" data-cs="Každý balíček lze rozšířit o doplňkové služby. Ceny jsou orientační — finální kalkulace závisí na rozsahu projektu." data-en="Every package can be extended with add-on services. Prices are indicative — final pricing depends on project scope.">Každý balíček lze rozšířit o doplňkové služby. Ceny jsou orientační — finální kalkulace závisí na rozsahu projektu.</p>
+        <div class="defaults-banner">
+          <div class="defaults-banner__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+          </div>
+          <p data-cs="SEO optimalizace, responzivní design a rychlost jsou samozřejmostí — součástí každého balíčku bez příplatku." data-en="SEO optimization, responsive design and performance are standard — included in every package at no extra cost.">SEO optimalizace, responzivní design a rychlost jsou samozřejmostí — součástí každého balíčku bez příplatku.</p>
+        </div>
+      </div>
+      <div class="packages__grid">
+
+        <!-- STARTER -->
+        <div class="package-card">
+          <div class="package-card__header">
+            <span class="package-card__tier" data-cs="Starter" data-en="Starter">Starter</span>
+            <div class="package-card__price">
+              <span class="package-card__amount">9 900 <small>Kč</small></span>
+            </div>
+            <p class="package-card__desc" data-cs="Ideální pro živnostníky a malé firmy, které potřebují profesionální online prezentaci." data-en="Perfect for freelancers and small businesses that need a professional online presence.">Ideální pro živnostníky a malé firmy, které potřebují profesionální online prezentaci.</p>
+          </div>
+          <ul class="package-card__features">
+            <li data-cs="Responzivní design na míru" data-en="Custom responsive design">Responzivní design na míru</li>
+            <li data-cs="Až 5 podstránek" data-en="Up to 5 pages">Až 5 podstránek</li>
+            <li data-cs="Kontaktní formulář" data-en="Contact form">Kontaktní formulář</li>
+            <li data-cs="SEO optimalizace" data-en="SEO optimization">SEO optimalizace</li>
+            <li data-cs="Napojení na Google Analytics" data-en="Google Analytics integration">Napojení na Google Analytics</li>
+            <li data-cs="Nasazení na hosting" data-en="Hosting deployment">Nasazení na hosting</li>
+            <li class="disabled" data-cs="Vlastní CMS" data-en="Custom CMS">Vlastní CMS</li>
+            <li class="disabled" data-cs="Vícejazyčnost" data-en="Multilingual">Vícejazyčnost</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--full" data-cs="Mám zájem" data-en="Get Started">Mám zájem</a>
+        </div>
+
+        <!-- BUSINESS -->
+        <div class="package-card package-card--featured">
+          <div class="package-card__badge" data-cs="Nejoblíbenější" data-en="Most Popular">Nejoblíbenější</div>
+          <div class="package-card__header">
+            <span class="package-card__tier" data-cs="Business" data-en="Business">Business</span>
+            <div class="package-card__price">
+              <span class="package-card__amount">24 900 <small>Kč</small></span>
+            </div>
+            <p class="package-card__desc" data-cs="Pro firmy, které chtějí profesionální web s redakčním systémem a pokročilými funkcemi." data-en="For companies that want a professional site with CMS and advanced features.">Pro firmy, které chtějí profesionální web s redakčním systémem a pokročilými funkcemi.</p>
+          </div>
+          <ul class="package-card__features">
+            <li data-cs="Vše ze Starteru" data-en="Everything in Starter">Vše ze Starteru</li>
+            <li data-cs="Vlastní CMS" data-en="Custom CMS">Vlastní CMS</li>
+            <li data-cs="Blog / Magazín" data-en="Blog / Magazine">Blog / Magazín</li>
+            <li data-cs="Galerie & portfolio" data-en="Gallery & portfolio">Galerie & portfolio</li>
+            <li data-cs="CZ/EN verze" data-en="CZ/EN versions">CZ/EN verze</li>
+            <li data-cs="Mailing & notifikace" data-en="Mailing & notifications">Mailing & notifikace</li>
+            <li data-cs="Anti-spam ochrana" data-en="Anti-spam protection">Anti-spam ochrana</li>
+            <li data-cs="Registrace domény v ceně" data-en="Domain registration included">Registrace domény v ceně</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary btn--full" data-cs="Mám zájem" data-en="Get Started">Mám zájem</a>
+        </div>
+
+        <!-- E-COMMERCE -->
+        <div class="package-card">
+          <div class="package-card__header">
+            <span class="package-card__tier">E-commerce</span>
+            <div class="package-card__price">
+              <span class="package-card__amount">49 900 <small>Kč</small></span>
+            </div>
+            <p class="package-card__desc" data-cs="Kompletní e-shopové řešení se vším, co potřebujete pro online prodej." data-en="Complete e-commerce solution with everything you need for online sales.">Kompletní e-shopové řešení se vším, co potřebujete pro online prodej.</p>
+          </div>
+          <ul class="package-card__features">
+            <li data-cs="Vše z Business" data-en="Everything in Business">Vše z Business</li>
+            <li data-cs="Produktový katalog" data-en="Product catalog">Produktový katalog</li>
+            <li data-cs="Košík & objednávky" data-en="Cart & orders">Košík & objednávky</li>
+            <li data-cs="Platební brána GoPay" data-en="GoPay payment gateway">Platební brána GoPay</li>
+            <li data-cs="Napojení na Zásilkovnu" data-en="Zásilkovna integration">Napojení na Zásilkovnu</li>
+            <li data-cs="Newsletter systém" data-en="Newsletter system">Newsletter systém</li>
+            <li data-cs="Admin panel" data-en="Admin panel">Admin panel</li>
+            <li data-cs="Správa uživatelů & rolí" data-en="User & role management">Správa uživatelů & rolí</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--full" data-cs="Mám zájem" data-en="Get Started">Mám zájem</a>
+        </div>
+      </div>
+
+      <!-- ADD-ONS -->
+      <div class="addons">
+        <h3 class="addons__title" data-cs="Doplňkové služby" data-en="Add-on Services">Doplňkové služby</h3>
+        <div class="addons__grid">
+          <div class="addon">
+            <span class="addon__name" data-cs="Tvorba loga" data-en="Logo Design">Tvorba loga</span>
+            <span class="addon__price" data-cs="od 3 000 Kč" data-en="from 3 000 CZK">od 3 000 Kč</span>
+          </div>
+          <div class="addon">
+            <span class="addon__name" data-cs="Copywriting & texty" data-en="Copywriting">Copywriting & texty</span>
+            <span class="addon__price" data-cs="od 2 000 Kč" data-en="from 2 000 CZK">od 2 000 Kč</span>
+          </div>
+          <div class="addon">
+            <span class="addon__name" data-cs="Registrace domény" data-en="Domain Registration">Registrace domény</span>
+            <span class="addon__price" data-cs="cena domény + 500 Kč" data-en="domain price + 500 CZK">cena domény + 500 Kč</span>
+          </div>
+          <div class="addon">
+            <span class="addon__name" data-cs="Údržba & servis" data-en="Maintenance & Support">Údržba & servis</span>
+            <span class="addon__price" data-cs="od 1 000 Kč/měs." data-en="from 1 000 CZK/mo.">od 1 000 Kč/měs.</span>
+          </div>
+          <div class="addon">
+            <span class="addon__name" data-cs="Další jazyková mutace" data-en="Additional Language">Další jazyková mutace</span>
+            <span class="addon__price" data-cs="+ 30 % z ceny" data-en="+ 30% of price">+ 30 % z ceny</span>
+          </div>
+          <div class="addon">
+            <span class="addon__name" data-cs="AI chatbot" data-en="AI Chatbot">AI chatbot</span>
+            <span class="addon__price" data-cs="od 5 000 Kč" data-en="from 5 000 CZK">od 5 000 Kč</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIGURATOR -->
+  <section class="section section--dark" id="configurator">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag" data-cs="Konfigurátor" data-en="Configurator">Konfigurátor</span>
+        <h2 class="section__title" data-cs="Složte si svůj web" data-en="Build Your Website">Složte si svůj web</h2>
+        <p class="section__desc" data-cs="Vyberte si funkce, které potřebujete, a uvidíte orientační cenu na míru. Jako v pizzerii — ale lepší." data-en="Pick the features you need and see an estimated price. Like a pizzeria — but better.">Vyberte si funkce, které potřebujete, a uvidíte orientační cenu na míru. Jako v pizzerii — ale lepší.</p>
+      </div>
+
+      <div class="configurator" id="configuratorApp">
+        <!-- Base -->
+        <div class="config-section">
+          <h3 class="config-section__title" data-cs="Základ" data-en="Base">Základ</h3>
+          <p class="config-section__note" data-cs="Každý web obsahuje: responzivní design, SEO optimalizaci, kontaktní formulář a nasazení." data-en="Every website includes: responsive design, SEO optimization, contact form and deployment.">Každý web obsahuje: responzivní design, SEO optimalizaci, kontaktní formulář a nasazení.</p>
+          <div class="config-options">
+            <label class="config-option config-option--radio">
+              <input type="radio" name="base" value="5" data-price="5900" checked>
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Až 5 stránek" data-en="Up to 5 pages">Až 5 stránek</span>
+                <span class="config-option__price">5 900 Kč</span>
+              </span>
+            </label>
+            <label class="config-option config-option--radio">
+              <input type="radio" name="base" value="10" data-price="9900">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Až 10 stránek" data-en="Up to 10 pages">Až 10 stránek</span>
+                <span class="config-option__price">9 900 Kč</span>
+              </span>
+            </label>
+            <label class="config-option config-option--radio">
+              <input type="radio" name="base" value="unlimited" data-price="14900">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Neomezený počet stránek" data-en="Unlimited pages">Neomezený počet stránek</span>
+                <span class="config-option__price">14 900 Kč</span>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Features -->
+        <div class="config-section">
+          <h3 class="config-section__title" data-cs="Funkce" data-en="Features">Funkce</h3>
+          <div class="config-options">
+            <label class="config-option">
+              <input type="checkbox" data-price="8000" data-feature="cms">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Vlastní CMS (redakční systém)" data-en="Custom CMS">Vlastní CMS (redakční systém)</span>
+                <span class="config-option__price">+ 8 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="5000" data-feature="blog">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Blog / Magazín" data-en="Blog / Magazine">Blog / Magazín</span>
+                <span class="config-option__price">+ 5 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="4000" data-feature="gallery">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Galerie & Portfolio" data-en="Gallery & Portfolio">Galerie & Portfolio</span>
+                <span class="config-option__price">+ 4 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="6000" data-feature="multilang">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Vícejazyčnost (CZ/EN)" data-en="Multilingual (CZ/EN)">Vícejazyčnost (CZ/EN)</span>
+                <span class="config-option__price">+ 6 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="4000" data-feature="mailing">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Mailing & Newsletter" data-en="Mailing & Newsletter">Mailing & Newsletter</span>
+                <span class="config-option__price">+ 4 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="15000" data-feature="eshop">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="E-shop (katalog, košík, objednávky)" data-en="E-shop (catalog, cart, orders)">E-shop (katalog, košík, objednávky)</span>
+                <span class="config-option__price">+ 15 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="5000" data-feature="gopay">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Platební brána GoPay" data-en="GoPay Payment Gateway">Platební brána GoPay</span>
+                <span class="config-option__price">+ 5 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="4000" data-feature="zasilkovna">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Napojení na Zásilkovnu" data-en="Zásilkovna Integration">Napojení na Zásilkovnu</span>
+                <span class="config-option__price">+ 4 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="5000" data-feature="admin">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Admin panel & správa uživatelů" data-en="Admin Panel & User Management">Admin panel & správa uživatelů</span>
+                <span class="config-option__price">+ 5 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="5000" data-feature="chatbot">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="AI Chatbot" data-en="AI Chatbot">AI Chatbot</span>
+                <span class="config-option__price">+ 5 000 Kč</span>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Extras -->
+        <div class="config-section">
+          <h3 class="config-section__title" data-cs="Kreativní služby" data-en="Creative Services">Kreativní služby</h3>
+          <div class="config-options">
+            <label class="config-option">
+              <input type="checkbox" data-price="3000" data-feature="logo">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Tvorba loga" data-en="Logo Design">Tvorba loga</span>
+                <span class="config-option__price">+ 3 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="2000" data-feature="copy">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Copywriting & texty" data-en="Copywriting">Copywriting & texty</span>
+                <span class="config-option__price">+ 2 000 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="500" data-feature="domain">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Registrace domény (+ cena domény)" data-en="Domain Registration (+ domain cost)">Registrace domény (+ cena domény)</span>
+                <span class="config-option__price">+ 500 Kč</span>
+              </span>
+            </label>
+            <label class="config-option">
+              <input type="checkbox" data-price="1000" data-feature="maintenance">
+              <span class="config-option__check"></span>
+              <span class="config-option__body">
+                <span class="config-option__name" data-cs="Měsíční údržba & servis" data-en="Monthly Maintenance">Měsíční údržba & servis</span>
+                <span class="config-option__price">+ 1 000 Kč<small>/</small><span data-cs="měs." data-en="mo.">měs.</span></span>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="config-summary">
+          <div class="config-summary__inner">
+            <div class="config-summary__left">
+              <div class="config-summary__label" data-cs="Vaše sestava" data-en="Your Build">Vaše sestava</div>
+              <div class="config-summary__items" id="configSummaryItems">
+                <span class="config-summary__item" data-cs="Responzivní design" data-en="Responsive design">Responzivní design</span>
+                <span class="config-summary__item" data-cs="SEO optimalizace" data-en="SEO optimization">SEO optimalizace</span>
+                <span class="config-summary__item" data-cs="Kontaktní formulář" data-en="Contact form">Kontaktní formulář</span>
+              </div>
+            </div>
+            <div class="config-summary__right">
+              <div class="config-summary__label" data-cs="Orientační cena" data-en="Estimated Price">Orientační cena</div>
+              <div class="config-summary__price" id="configPrice">5 900 Kč</div>
+              <div class="config-summary__monthly" id="configMonthly"></div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn--primary btn--full config-summary__cta" data-cs="Chci nezávaznou nabídku" data-en="Get a Free Quote">Chci nezávaznou nabídku</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag" data-cs="Proces" data-en="Process">Proces</span>
+        <h2 class="section__title" data-cs="Od nápadu k hotovému webu" data-en="From idea to finished website">Od nápadu k hotovému webu</h2>
+      </div>
+      <div class="process__timeline">
+        <div class="process__step" data-reveal>
+          <div class="process__number">01</div>
+          <h3 data-cs="Konzultace" data-en="Consultation">Konzultace</h3>
+          <p data-cs="Probereme vaše potřeby, cíle a představy. Zdarma a nezávazně." data-en="We discuss your needs, goals and vision. Free and non-binding.">Probereme vaše potřeby, cíle a představy. Zdarma a nezávazně.</p>
+        </div>
+        <div class="process__step" data-reveal>
+          <div class="process__number">02</div>
+          <h3 data-cs="Návrh & design" data-en="Design & Mockup">Návrh & design</h3>
+          <p data-cs="Vytvoříme grafický návrh a strukturu webu. Iterujeme, dokud nebude perfektní." data-en="We create a visual mockup and site structure. We iterate until it's perfect.">Vytvoříme grafický návrh a strukturu webu. Iterujeme, dokud nebude perfektní.</p>
+        </div>
+        <div class="process__step" data-reveal>
+          <div class="process__number">03</div>
+          <h3 data-cs="Vývoj" data-en="Development">Vývoj</h3>
+          <p data-cs="Kódujeme s důrazem na rychlost, bezpečnost a kvalitu. Průběžně vás informujeme." data-en="We code with focus on speed, security and quality. We keep you updated throughout.">Kódujeme s důrazem na rychlost, bezpečnost a kvalitu. Průběžně vás informujeme.</p>
+        </div>
+        <div class="process__step" data-reveal>
+          <div class="process__number">04</div>
+          <h3 data-cs="Nasazení & podpora" data-en="Launch & Support">Nasazení & podpora</h3>
+          <p data-cs="Nasadíme web na vaši doménu a zajistíme, že vše běží hladce. Jsme tu i po spuštění." data-en="We deploy to your domain and ensure everything runs smoothly. We're here after launch too.">Nasadíme web na vaši doménu a zajistíme, že vše běží hladce. Jsme tu i po spuštění.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag" data-cs="Kontakt" data-en="Contact">Kontakt</span>
+        <h2 class="section__title" data-cs="Pojďme spolupracovat" data-en="Let's work together">Pojďme spolupracovat</h2>
+        <p class="section__desc" data-cs="Napište nám a my se vám ozveme do 24 hodin. Nezávazně." data-en="Write to us and we'll get back to you within 24 hours. No obligation.">Napište nám a my se vám ozveme do 24 hodin. Nezávazně.</p>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="contact-form__row">
+          <div class="contact-form__field">
+            <label for="name" data-cs="Jméno" data-en="Name">Jméno</label>
+            <input type="text" id="name" name="name" required data-cs-placeholder="Vaše jméno" data-en-placeholder="Your name" placeholder="Vaše jméno">
+          </div>
+          <div class="contact-form__field">
+            <label for="email" data-cs="E-mail" data-en="Email">E-mail</label>
+            <input type="email" id="email" name="email" required placeholder="vas@email.cz">
+          </div>
+        </div>
+        <div class="contact-form__field">
+          <label for="package" data-cs="Zajímá mě" data-en="I'm interested in">Zajímá mě</label>
+          <select id="package" name="package">
+            <option value="starter">Starter — 9 900 Kč</option>
+            <option value="business" selected>Business — 24 900 Kč</option>
+            <option value="ecommerce">E-commerce — 49 900 Kč</option>
+            <option value="custom" data-cs="Jiné / na míru" data-en="Other / custom">Jiné / na míru</option>
+          </select>
+        </div>
+        <div class="contact-form__field">
+          <label for="message" data-cs="Zpráva" data-en="Message">Zpráva</label>
+          <textarea id="message" name="message" rows="5" required data-cs-placeholder="Popište svůj projekt nebo nám napište cokoliv..." data-en-placeholder="Describe your project or write us anything..."></textarea>
+        </div>
+        <!-- Honeypot -->
+        <div class="contact-form__hp" aria-hidden="true">
+          <input type="text" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" data-cs="Odeslat zprávu" data-en="Send Message">Odeslat zprávu</button>
+        <p class="contact-form__status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="Artisens_Logo.png" alt="Artisens" width="120" height="34">
+        <p data-cs="Tvoříme digitální zážitky." data-en="We craft digital experiences.">Tvoříme digitální zážitky.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#about" data-cs="O nás" data-en="About">O nás</a>
+        <a href="#services" data-cs="Služby" data-en="Services">Služby</a>
+        <a href="#packages" data-cs="Balíčky" data-en="Packages">Balíčky</a>
+        <a href="#contact" data-cs="Kontakt" data-en="Contact">Kontakt</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Artisens. <span data-cs="Všechna práva vyhrazena." data-en="All rights reserved.">Všechna práva vyhrazena.</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
